@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "SnapTranscript — YouTube Transcript to Markdown & SRT",
+  "name": "SnapTranscript — YouTube Transcript Exporter",
   "short_name": "SnapTranscript",
   "version": "1.0.0",
   "description": "Extract clean YouTube video transcripts with timestamps locally. Copy or export Markdown, TXT & SRT in 1 click—zero cloud tracking.",
