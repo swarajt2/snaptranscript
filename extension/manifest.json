@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "SnapTranscript — YouTube Transcript to Markdown & SRT",
+  "short_name": "SnapTranscript",
+  "version": "1.0.0",
+  "description": "Extract clean YouTube video transcripts with timestamps locally. Copy or export Markdown, TXT & SRT in 1 click—zero cloud tracking.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://www.youtube.com/*", "https://live.dodopayments.com/*"],
+  "icons": { "48": "icons/icon48.png", "96": "icons/icon96.png", "128": "icons/icon128.png" },
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/watch*"],
+      "js": ["lib/core.js", "content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "SnapTranscript — YouTube Transcript",
+    "default_icon": { "48": "icons/icon48.png", "96": "icons/icon96.png", "128": "icons/icon128.png" }
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "snaptranscript@swarajt2.github.io",
+      "strict_min_version": "109.0",
+      "data_collection_permissions": { "required": ["none"] }
+    }
+  }
+}
