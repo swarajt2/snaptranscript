@@ -1,0 +1,20 @@
+*{box-sizing:border-box}body{margin:0;width:380px;font:13px/1.4 system-ui,sans-serif;background:#0f1117;color:#e6e8ee}
+.hdr{display:flex;justify-content:space-between;align-items:center;padding:12px 14px;background:#161a24;border-bottom:1px solid #262c3a}
+.title{font-weight:700;font-size:15px}.sub{color:#8b93a7;font-size:11px}
+.pill{background:#2a3042;border-radius:99px;padding:3px 10px;font-size:11px;font-weight:700}.pill.pro{background:#1f7a4d;color:#fff}
+.tabs{display:flex;border-bottom:1px solid #262c3a}.tab{flex:1;background:none;border:0;color:#8b93a7;padding:9px;cursor:pointer;font:inherit}
+.tab.active{color:#fff;border-bottom:2px solid #ff4d4d}.panel{display:none;padding:12px 14px}.panel.active{display:block}
+.hidden{display:none!important}.empty{padding:20px 8px;text-align:center;color:#aab}
+.vtitle{font-weight:600;margin-bottom:2px}.vmeta{color:#8b93a7;font-size:12px;margin-bottom:10px}
+.row{display:flex;gap:6px;margin-bottom:10px}.select,.input{background:#1b2030;color:#e6e8ee;border:1px solid #2c3347;border-radius:6px;padding:7px;font:inherit}
+.select{max-width:140px}.row .input{flex:1}.input{width:100%}
+.btns{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+button{background:#2b3350;color:#fff;border:0;border-radius:6px;padding:8px 10px;cursor:pointer;font:inherit}
+button:hover{background:#38426a}button.ghost{background:#1b2030}button em{font-style:normal;font-size:9px;background:#ff4d4d;border-radius:3px;padding:1px 4px;margin-left:3px}
+.pro-unlocked button em{display:none}
+.preview{max-height:150px;overflow:auto;background:#12151e;border:1px solid #262c3a;border-radius:6px;padding:8px;font-size:12px}
+.preview div{margin-bottom:4px}.preview b{color:#ff8a8a;font-weight:600;margin-right:4px}
+.toast{position:fixed;bottom:10px;left:50%;transform:translateX(-50%);background:#1f7a4d;padding:6px 12px;border-radius:6px}
+.note{color:#aab3c5}.small{font-size:11px}.lbl{display:block;margin:10px 0 4px;color:#8b93a7}
+.upgrade{display:block;text-align:center;background:#ff4d4d;color:#fff;padding:10px;border-radius:8px;text-decoration:none;font-weight:700;margin:8px 0}
+.lib-item{display:flex;justify-content:space-between;gap:8px;padding:8px 0;border-bottom:1px solid #262c3a}.lib-item span{flex:1;overflow:hidden;text-overflow:ellipsis}
