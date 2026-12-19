@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>SnapTranscript</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="hdr">
+    <div>
+      <div class="title">SnapTranscript</div>
+      <div class="sub" id="status">Loading transcript…</div>
+    </div>
+    <span class="pill" id="plan-pill">FREE</span>
+  </header>
+  <nav class="tabs">
+    <button class="tab active" data-tab="transcript" type="button">Transcript</button>
+    <button class="tab" data-tab="library" type="button">Library</button>
+    <button class="tab" data-tab="pro" type="button">Pro</button>
+  </nav>
+
+  <main id="tab-transcript" class="panel active">
+    <div id="error" class="empty hidden"></div>
+    <div id="ui" class="hidden">
+      <div class="vtitle" id="vtitle"></div>
+      <div class="vmeta"><span id="vchannel"></span> · <span id="vcount"></span> segments</div>
+      <div class="row">
+        <select id="lang" class="select"></select>
+        <input id="filter" class="input" type="search" placeholder="Search transcript…" />
+      </div>
+      <div class="btns">
+        <button id="copy-text" type="button">Copy Clean Text</button>
+        <button id="copy-md" type="button">Copy Timestamped Markdown</button>
+        <button id="dl-txt" type="button">Download .txt</button>
+      </div>
+      <div class="btns pro-row">
+        <button id="dl-md" type="button" data-pro>Download .md <em>PRO</em></button>
+        <button id="dl-srt" type="button" data-pro>Download .srt <em>PRO</em></button>
+        <button id="copy-ai" type="button" data-pro>Copy AI Summary Prompt <em>PRO</em></button>
+        <button id="save-lib" type="button" data-pro>Save to Library <em>PRO</em></button>
+      </div>
+      <div id="preview" class="preview"></div>
+    </div>
+    <div id="toast" class="toast hidden"></div>
+  </main>
+
+  <main id="tab-library" class="panel">
+    <div id="lib-locked" class="empty hidden">The Saved Transcript Library is a Pro feature.</div>
+    <div id="lib-list"></div>
+  </main>
+
+  <main id="tab-pro" class="panel">
+    <p class="note"><b>SnapTranscript Pro — $14 lifetime.</b> Markdown with YAML frontmatter &amp; clickable timestamps, SRT subtitles, AI summary prompt and a local Saved Library. Up to 3 browsers.</p>
+    <a id="upgrade" class="upgrade" target="_blank" rel="noopener noreferrer" href="https://swarajt2.github.io/snaptranscript/#pricing">Upgrade to Pro — $14</a>
+    <label class="lbl" for="key">License key</label>
+    <input id="key" class="input" type="text" placeholder="Paste license key" autocomplete="off" spellcheck="false" />
+    <div class="btns"><button id="activate" type="button">Activate</button><button id="deactivate" type="button" class="ghost">Remove key</button></div>
+    <div id="lic-msg" class="note"></div>
+    <p class="note small">Transcripts never leave your device. Activation only contacts Dodo Payments to validate your key.</p>
+  </main>
+  <script src="lib/core.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
