@@ -1,0 +1,20 @@
+{
+  "zipPath": "/root/agy-workspace/business/snaptranscript/dist/snaptranscript-v1.0.0.zip",
+  "guid": "snaptranscript@swarajt2.github.io",
+  "slug": "snaptranscript-youtube-md",
+  "name": "SnapTranscript — YouTube Transcript Exporter",
+  "summary": "Extract clean YouTube transcripts with timestamps locally. Copy or export Markdown, TXT & SRT in 1 click. Zero cloud tracking.",
+  "description": "SnapTranscript pulls the transcript of the YouTube video you're watching and lets you copy or export it in one click — entirely inside your browser.\n\nFREE\n• Copy clean transcript text\n• Copy timestamped Markdown\n• Download .txt\n• Search/filter transcript segments\n• Pick any available caption language (including auto-generated)\n\nPRO ($14 lifetime, optional)\n• Download Markdown (.md) with YAML frontmatter and clickable timestamp links\n• Download SRT subtitles (.srt)\n• One-click AI summary prompt for ChatGPT, Claude or Gemini\n• Saved transcript library in local browser storage\n\nPRIVACY\nNo analytics, no accounts, no servers. Transcripts never leave your device. The only extra network request is Pro license activation with Dodo Payments.\n\nHow to use: open a YouTube video, click the SnapTranscript toolbar icon.",
+  "categories": [
+    "photos-music-videos"
+  ],
+  "license": "MIT",
+  "homepage": "https://swarajt2.github.io/snaptranscript/",
+  "supportUrl": "https://github.com/swarajt2/snaptranscript/issues",
+  "privacyPolicy": "SnapTranscript collects no data. All transcript processing happens locally in your browser. Saved transcripts and license keys are stored only in local extension storage. The only external requests are to youtube.com (to read captions of the video you are viewing) and, when you activate a Pro license key, to live.dodopayments.com. Full policy: https://swarajt2.github.io/snaptranscript/privacy.html",
+  "tags": [
+    "youtube"
+  ],
+  "iconPath": "/root/agy-workspace/business/snaptranscript/docs/logo-256.png",
+  "releaseNotes": "Initial public release."
+}
