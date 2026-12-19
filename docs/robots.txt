@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://swarajt2.github.io/snaptranscript/sitemap.xml
